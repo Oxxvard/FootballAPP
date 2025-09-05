@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FootLive - Scores de Football en Direct</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <span class="logo">⚽</span>
+                <h1 class="app-title">FootLive</h1>
+                <div class="live-indicator">
+                    <span class="live-dot"></span>
+                    <span class="live-text">LIVE</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="live">
+                <span class="tab-icon">🔴</span>
+                <span class="tab-text">Live</span>
+            </button>
+            <button class="tab-btn" data-tab="upcoming">
+                <span class="tab-icon">📅</span>
+                <span class="tab-text">À Venir</span>
+            </button>
+            <button class="tab-btn" data-tab="results">
+                <span class="tab-icon">📊</span>
+                <span class="tab-text">Résultats</span>
+            </button>
+            <button class="tab-btn" data-tab="teams">
+                <span class="tab-icon">👥</span>
+                <span class="tab-text">Équipes</span>
+            </button>
+        </nav>
+
+        <!-- Content Sections -->
+        <main class="main-content">
+            <!-- Live Matches Tab -->
+            <section class="tab-content active" id="live-tab">
+                <div class="section-header">
+                    <h2>Matches en Direct</h2>
+                    <div class="refresh-indicator">
+                        <span class="refresh-dot"></span>
+                        <span>Mise à jour auto</span>
+                    </div>
+                </div>
+                <div class="matches-container" id="live-matches">
+                    <!-- Live matches will be dynamically populated -->
+                </div>
+            </section>
+
+            <!-- Upcoming Matches Tab -->
+            <section class="tab-content" id="upcoming-tab">
+                <div class="section-header">
+                    <h2>Prochains Matches</h2>
+                </div>
+                <div class="matches-container" id="upcoming-matches">
+                    <!-- Upcoming matches will be dynamically populated -->
+                </div>
+            </section>
+
+            <!-- Results Tab -->
+            <section class="tab-content" id="results-tab">
+                <div class="section-header">
+                    <h2>Résultats Récents</h2>
+                </div>
+                <div class="matches-container" id="completed-matches">
+                    <!-- Completed matches will be dynamically populated -->
+                </div>
+            </section>
+
+            <!-- Teams Tab -->
+            <section class="tab-content" id="teams-tab">
+                <div class="section-header">
+                    <h2>Équipes</h2>
+                </div>
+                <div class="teams-container" id="teams-list">
+                    <!-- Teams will be dynamically populated -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

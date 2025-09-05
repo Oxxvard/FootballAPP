@@ -1,0 +1,1014 @@
+{
+  "live_matches": [
+    {
+      "id": 1,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "away_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "status": "LIVE",
+      "minute": 49,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "date": "2025-09-05",
+      "time": "19:00",
+      "events": [
+        {
+          "minute": 39,
+          "type": "goal",
+          "player": "Joueur 14",
+          "team": "home"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "status": "LIVE",
+      "minute": 42,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "date": "2025-09-05",
+      "time": "19:30",
+      "events": [
+        {
+          "minute": 8,
+          "type": "goal",
+          "player": "Joueur 10",
+          "team": "away"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "competition": {
+        "id": 1,
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "🇫🇷"
+      },
+      "home_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "status": "LIVE",
+      "minute": 78,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "date": "2025-09-05",
+      "time": "20:00",
+      "events": [
+        {
+          "minute": 53,
+          "type": "goal",
+          "player": "Joueur 14",
+          "team": "away"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "competition": {
+        "id": 1,
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "🇫🇷"
+      },
+      "home_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "status": "LIVE",
+      "minute": 81,
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "date": "2025-09-05",
+      "time": "19:00",
+      "events": [
+        {
+          "minute": 19,
+          "type": "goal",
+          "player": "Joueur 19",
+          "team": "away"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "competition": {
+        "id": 3,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+      },
+      "home_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "status": "LIVE",
+      "minute": 5,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "date": "2025-09-05",
+      "time": "21:15",
+      "events": [
+        {
+          "minute": 26,
+          "type": "goal",
+          "player": "Joueur 1",
+          "team": "home"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "competition": {
+        "id": 3,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+      },
+      "home_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "LIVE",
+      "minute": 77,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "date": "2025-09-05",
+      "time": "21:15",
+      "events": [
+        {
+          "minute": 63,
+          "type": "goal",
+          "player": "Joueur 9",
+          "team": "away"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "competition": {
+        "id": 4,
+        "name": "Ligue des Champions",
+        "country": "Europe",
+        "logo": "🏆"
+      },
+      "home_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 9,
+        "name": "Bayern Munich",
+        "logo": "🔴",
+        "country": "Germany"
+      },
+      "status": "LIVE",
+      "minute": 66,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "date": "2025-09-05",
+      "time": "20:00",
+      "events": [
+        {
+          "minute": 37,
+          "type": "goal",
+          "player": "Joueur 12",
+          "team": "away"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 9,
+        "name": "Bayern Munich",
+        "logo": "🔴",
+        "country": "Germany"
+      },
+      "away_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "status": "LIVE",
+      "minute": 64,
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "date": "2025-09-05",
+      "time": "19:15",
+      "events": [
+        {
+          "minute": 11,
+          "type": "goal",
+          "player": "Joueur 13",
+          "team": "away"
+        }
+      ]
+    }
+  ],
+  "upcoming_matches": [
+    {
+      "id": 20,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "away_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-09",
+      "time": "16:15",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 21,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 2,
+        "name": "Olympique de Marseille",
+        "logo": "⚪🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-09",
+      "time": "18:30",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 22,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-06",
+      "time": "16:15",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 23,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-09",
+      "time": "18:15",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 24,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-07",
+      "time": "17:30",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 25,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "away_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-12",
+      "time": "21:00",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 26,
+      "competition": {
+        "id": 4,
+        "name": "Ligue des Champions",
+        "country": "Europe",
+        "logo": "🏆"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 3,
+        "name": "AS Monaco",
+        "logo": "🔴⚪",
+        "country": "France"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-11",
+      "time": "15:45",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 27,
+      "competition": {
+        "id": 4,
+        "name": "Ligue des Champions",
+        "country": "Europe",
+        "logo": "🏆"
+      },
+      "home_team": {
+        "id": 2,
+        "name": "Olympique de Marseille",
+        "logo": "⚪🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-07",
+      "time": "21:30",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 28,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 9,
+        "name": "Bayern Munich",
+        "logo": "🔴",
+        "country": "Germany"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-10",
+      "time": "19:15",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 29,
+      "competition": {
+        "id": 4,
+        "name": "Ligue des Champions",
+        "country": "Europe",
+        "logo": "🏆"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "SCHEDULED",
+      "date": "2025-09-09",
+      "time": "16:00",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  ],
+  "completed_matches": [
+    {
+      "id": 40,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "away_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-03",
+      "time": "19:30",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
+    },
+    {
+      "id": 41,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-02",
+      "time": "18:00",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 42,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "status": "FINISHED",
+      "date": "2025-08-29",
+      "time": "19:15",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 43,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "status": "FINISHED",
+      "date": "2025-08-31",
+      "time": "16:30",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
+    },
+    {
+      "id": 44,
+      "competition": {
+        "id": 4,
+        "name": "Ligue des Champions",
+        "country": "Europe",
+        "logo": "🏆"
+      },
+      "home_team": {
+        "id": 10,
+        "name": "AC Milan",
+        "logo": "🔴⚫",
+        "country": "Italy"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-04",
+      "time": "15:30",
+      "score": {
+        "home": 3,
+        "away": 1
+      }
+    },
+    {
+      "id": 45,
+      "competition": {
+        "id": 1,
+        "name": "Ligue 1",
+        "country": "France",
+        "logo": "🇫🇷"
+      },
+      "home_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-04",
+      "time": "15:15",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "id": 46,
+      "competition": {
+        "id": 2,
+        "name": "La Liga",
+        "country": "Spain",
+        "logo": "🇪🇸"
+      },
+      "home_team": {
+        "id": 8,
+        "name": "Liverpool",
+        "logo": "🔴",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 1,
+        "name": "Paris Saint-Germain",
+        "logo": "🔴🔵",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-08-29",
+      "time": "16:30",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "id": 47,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 7,
+        "name": "Manchester City",
+        "logo": "🔵",
+        "country": "England"
+      },
+      "away_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-02",
+      "time": "15:45",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "id": 48,
+      "competition": {
+        "id": 3,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+      },
+      "home_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 4,
+        "name": "Lyon",
+        "logo": "🔵⚪",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-08-31",
+      "time": "19:00",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "id": 49,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 2,
+        "name": "Olympique de Marseille",
+        "logo": "⚪🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "status": "FINISHED",
+      "date": "2025-08-30",
+      "time": "16:30",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
+    },
+    {
+      "id": 50,
+      "competition": {
+        "id": 3,
+        "name": "Premier League",
+        "country": "England",
+        "logo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+      },
+      "home_team": {
+        "id": 2,
+        "name": "Olympique de Marseille",
+        "logo": "⚪🔵",
+        "country": "France"
+      },
+      "away_team": {
+        "id": 5,
+        "name": "Real Madrid",
+        "logo": "⚪",
+        "country": "Spain"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-04",
+      "time": "21:45",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "id": 51,
+      "competition": {
+        "id": 5,
+        "name": "Bundesliga",
+        "country": "Germany",
+        "logo": "🇩🇪"
+      },
+      "home_team": {
+        "id": 6,
+        "name": "FC Barcelona",
+        "logo": "🔴🔵",
+        "country": "Spain"
+      },
+      "away_team": {
+        "id": 3,
+        "name": "AS Monaco",
+        "logo": "🔴⚪",
+        "country": "France"
+      },
+      "status": "FINISHED",
+      "date": "2025-09-01",
+      "time": "18:30",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Paris Saint-Germain",
+      "logo": "🔴🔵",
+      "country": "France"
+    },
+    {
+      "id": 2,
+      "name": "Olympique de Marseille",
+      "logo": "⚪🔵",
+      "country": "France"
+    },
+    {
+      "id": 3,
+      "name": "AS Monaco",
+      "logo": "🔴⚪",
+      "country": "France"
+    },
+    {
+      "id": 4,
+      "name": "Lyon",
+      "logo": "🔵⚪",
+      "country": "France"
+    },
+    {
+      "id": 5,
+      "name": "Real Madrid",
+      "logo": "⚪",
+      "country": "Spain"
+    },
+    {
+      "id": 6,
+      "name": "FC Barcelona",
+      "logo": "🔴🔵",
+      "country": "Spain"
+    },
+    {
+      "id": 7,
+      "name": "Manchester City",
+      "logo": "🔵",
+      "country": "England"
+    },
+    {
+      "id": 8,
+      "name": "Liverpool",
+      "logo": "🔴",
+      "country": "England"
+    },
+    {
+      "id": 9,
+      "name": "Bayern Munich",
+      "logo": "🔴",
+      "country": "Germany"
+    },
+    {
+      "id": 10,
+      "name": "AC Milan",
+      "logo": "🔴⚫",
+      "country": "Italy"
+    }
+  ],
+  "competitions": [
+    {
+      "id": 1,
+      "name": "Ligue 1",
+      "country": "France",
+      "logo": "🇫🇷"
+    },
+    {
+      "id": 2,
+      "name": "La Liga",
+      "country": "Spain",
+      "logo": "🇪🇸"
+    },
+    {
+      "id": 3,
+      "name": "Premier League",
+      "country": "England",
+      "logo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+    },
+    {
+      "id": 4,
+      "name": "Ligue des Champions",
+      "country": "Europe",
+      "logo": "🏆"
+    },
+    {
+      "id": 5,
+      "name": "Bundesliga",
+      "country": "Germany",
+      "logo": "🇩🇪"
+    }
+  ]
+}
